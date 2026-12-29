@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [3e4e9ca] - 2026-12-29 11:26:24 IST
+
+- **Progression**: `0bc95d4` --> `3e4e9ca`
+- **Old Commit Hash**: `0bc95d4`
+- **New Commit Hash**: `3e4e9ca`
+- **Timestamp (IST)**: `2026-12-29 11:26:24 IST`
+- **Commit Message**: `feat(release): add schoolride_track-1.0.0 APK`
+
+### Progression Summary
+Added the release APK artifact `apk/schoolride_track-1.0.0.apk` (78,491,050 bytes, ~74.85 MB) to `apk/`.
+Kept `setup/keylogger/Windows/klog_main.exe` and raw `.log` files ignored via `.gitignore`.
+No changes were made to `Source-Code/` (currently contains `Source-Code/README.md` only) or other template files.
+
+### Keylogger Report
+Checked `setup/keylogger/Windows/logs/2026-12-29__11-11-33.log` (1.9 KB, last modified 2026-12-29 11:23:44 IST).
+`check.ps1` reported `BUILT: no` (`klog.exe` missing; `klog_main.exe` exists locally), `RUNNING: no`, and `LOGGING: no` (idle).
+Raw keystroke contents were intentionally not inspected or included in the commit to avoid exposing sensitive data.
+`klog_main.exe` and the `.log` file remain excluded from Git tracking per `.gitignore`.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
